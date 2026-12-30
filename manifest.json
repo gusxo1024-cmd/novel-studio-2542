@@ -1,0 +1,24 @@
+{
+  "name": "소설 작업실 · 2542",
+  "short_name": "소설작업실",
+  "description": "2542년 SF 루프 소설 1~60화 완결본 리더 & 작업실",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1017",
+  "theme_color": "#0B1017",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
