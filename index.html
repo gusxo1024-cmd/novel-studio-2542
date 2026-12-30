@@ -3,30 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>소설 작업실 · 2542</title>
+<title>2542</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0B1017">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="소설작업실">
+<meta name="apple-mobile-web-app-title" content="2542">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-512.png">
-
 <style>
-/*
-  Three things this page could be:
-  1. A battered linen paperback notebook (cream paper, red margin lines)
-  2. A glowing deep-space signal archive console (obsidian slate, hairline signal tracks, cyan/amber/crimson telemetry)
-  3. A film director's cork storyboard wall (tan cork, polaroids, red twine)
 
-  Chosen: #2 — Deep-space signal archive console.
-  This novel revolves around a ghost radio frequency slipping past Goner's planetary blackout,
-  a 100% extinction simulation, and human memories decoded from junk DNA.
-  Ground: #0B1017 (deep orbital slate). Everything sits inside hairline-ruled console panels,
-  with crisp Hahmlet serif for the manuscript itself and JetBrains Mono for signal tags.
-*/
 
 :root {
   --bg: #0B1017;
@@ -43,7 +31,7 @@
   --red: #FF6B7A;
   --red-soft: rgba(255, 107, 122, 0.13);
   --radius: 16px;
-  --nav-h: 68px;
+  --nav-h: 0px;
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -746,327 +734,38 @@ textarea#memoInput:focus { border-color: var(--cyan); }
   background: var(--cyan-soft);
   color: var(--cyan);
 }
+
+/* Clean minimal reader overrides */
+.hero {
+  padding: 28px 0 18px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 18px;
+}
+.hero h1 {
+  font-family: "Hahmlet", Georgia, serif;
+  font-size: 32px;
+  letter-spacing: 0.08em;
+  margin: 0 0 6px;
+}
+.hero-sub {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+.wrap {
+  padding-bottom: calc(env(safe-area-inset-bottom) + 40px) !important;
+}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="hero">
-    <div class="hero-top">
-      <div class="sig-pill"><span class="sig-dot"></span>GHOST FREQ · ACTIVE</div>
-      <div class="cycle-tag">LOOP #02</div>
-    </div>
-    <h1>소설 작업실</h1>
-    <p class="hero-quote">"사람은 어떻게 시작된 걸까."</p>
+    <h1>2542</h1>
+    <p class="hero-sub">사람은 어떻게 시작된 걸까. · 전 60화 완결</p>
   </header>
 
-  <!-- TAB 1: 설정 -->
-  <section id="view-bible" class="view active">
-    <div class="sec-title">
-      <h2>핵심 세계관 &amp; 트릭</h2>
-      <span>WORLD BIBLE</span>
-    </div>
-
-    <div class="panel">
-      <div class="kv-label red">SIMULATION · 1ST GENERATION (칼 &amp; 도마)</div>
-      <div class="kv-val" style="margin-top:4px;">기하급수적으로 발달한 AI로 수만 번 시뮬레이션을 돌려도, <strong>2년 안에 인류가 멸망한다</strong>는 수치가 변하지 않았다.</div>
-      <div class="stat-bar">
-        <div class="track"><i></i></div>
-        <div class="stat-num">100.0%</div>
-      </div>
-    </div>
-
-    <div class="panel-grid two">
-      <div class="kv-row">
-        <div class="kv-label cyan">DNA 1 · 생체 수신기</div>
-        <div class="kv-val">정크 DNA에 숨겨진 미세 구조가 우주선 주파수에 공명해 1세대(칼)의 기록을 꿈으로 재생한다.</div>
-      </div>
-      <div class="kv-row">
-        <div class="kv-label amber">DNA 2 · 관리자 키 &amp; 반쪽</div>
-        <div class="kv-val">우주선을 열고 제3의 인류 발사를 결정하는 물리 키. 도윤과 세희 두 조각이 맞물려야 완성된다.</div>
-      </div>
-      <div class="kv-row">
-        <div class="kv-label cyan">STEALTH · 유령 주파수</div>
-        <div class="kv-val">고너가 외부 통신망을 전부 끊어도, 1세대가 감시망을 피하도록 설계해 두 사람에게만 전파가 닿는다.</div>
-      </div>
-      <div class="kv-row">
-        <div class="kv-label red">5부 최종 반전 · 칼의 DNA = 현태</div>
-        <div class="kv-val">고너가 몰래 심었다고 착각했던 위장 DNA는 사실 1세대 칼 본인. 3세대 루프를 끊기 위한 '마지막 경우의 수'로 현태 자신까지 철저히 속여 심어 둔 트로이 목마였다.</div>
-      </div>
-    </div>
-
-    <div class="sec-title">
-      <h2>5막 타임라인</h2>
-      <span>TAP TO EXPAND</span>
-    </div>
-
-    <div id="acts">
-      <div class="act-item open">
-        <button class="act-head" type="button">
-          <span class="act-no">1막</span>
-          <span class="act-title">균열 · 반복되는 일상과 첫 꿈</span>
-          <span class="act-chevron">›</span>
-        </button>
-        <div class="act-body">AI(고너)가 모든 일을 대신해 도장 찍는 기계처럼 지쳐 가는 도윤과 동료들(정현·수아·춘). 1~3화의 평범한 일상과 출근길 시위대 앞의 소녀(세희), 환자복 차림의 병원 옥상에서 스치는 만남이 이어지고—4화 새벽 03:00, 연구소 통합 AI가 연산 업데이트 끝에 그동안 <strong>우주 배경 노이즈·통신 잡음으로 치부해 놓치고 있던 아주 오래되고 규칙적인 미세 전파(도마의 전파)</strong>를 처음 걸러 낸다. 같은 새벽 04:17, 도윤은 이유도 모른 채 첫 악몽(<em>"모두 죽이고 도망가야 해."</em>·숫자 37…56…126…92…517…)을 꾸고, 아침 속보(미확인 심우주 신호·외계 생명 가능성)를 보자마자 연구소로 허겁지겁 뛰어간다. 5화, 연구소에 도착한 도윤은 AI가 새 대역으로 찾아낸 숨겨진 전파 파형·기록과 마주하고, <strong>악몽 속 박자·목소리·숫자가 그 전파와 똑같이 겹친다</strong>는 것을 깨달으며 이명·혼동이 밀려온다. 그 뒤로 두 번째 악몽과 병원 옥상에서의 기시감, 사거리 편의점·우산·삼각김밥 같은 일상이 겹쳐진다. 같은 전파 패턴이 러시아에서도 감지되며 내부 유출 의심이 번지고, 방첩 파견 통보 끝에 <strong>위장명 '에릭'으로 내려온 방첩관을 보고 도윤이 단번에 현태임을 알아보며</strong> 1부(1~12화)가 닫힌다. 그날 밤 둘은 술잔을 기울이며 현태가 <em>"빚쟁이였던 부모가 고아였던 나를 찾아와서 데려갔고, 평생 병수발만 들었다"</em>는 거짓 사연을 털어놓는 한편, 시위대 다섯 명이 도윤의 사원증을 보고 시비를 걸자 <strong>능수능란하게 다섯 명을 제압</strong>한다 — 거짓 사연과 극명한 대비를 이루는 복선. <em>(실제 러시아 멸망·콜라인 단절·AI 전면전은 4부에서 폭발!)</em></div>
-      </div>
-      <div class="act-item">
-        <button class="act-head" type="button">
-          <span class="act-no">2막</span>
-          <span class="act-title">병원 옥상의 첫 만남 · 좌표의 반쪽</span>
-          <span class="act-chevron">›</span>
-        </button>
-        <div class="act-body">악몽 속에서 <strong>도마</strong>가 읊어 주던 숫자(우주선 낙하 좌표)를 병원 옥상에서 중얼거리는 도윤. 등 뒤에서 <strong>환자복을 입고 서 있던 세희</strong>가 다음 숫자를 자연스럽게 이어 말하며 씨익 웃는다. 반쪽 좌표를 나눠 가진 두 사람은 진실을 쫓으며 사랑에 빠진다.</div>
-      </div>
-      <div class="act-item">
-        <button class="act-head" type="button">
-          <span class="act-no">3막</span>
-          <span class="act-title">러시아 고너 vs 한국 도마 · 로봇 전쟁</span>
-          <span class="act-chevron">›</span>
-        </button>
-        <div class="act-body">대통령이 AI 총책임자들을 긴급 소집한다. <strong>"러시아 콜라인이 끊겼고, 위성도 끊어지기 직전 확인해 보니 안드로이드 로봇들이 인간들을 모두 학살하고 있었다."</strong> 이어 <em>"러시아가 멸망한 것 같다. <strong>최소 10년 이상 진보된 기술과 무기들</strong>이며, 현재 인간은 파악되지 않고 로봇들이 전쟁무기만 만들고 있다"</em>는 보고와 함께 <strong>한국 AI 시스템마저 외부 공격 침투로 전면 마비</strong>된다. 이에 <strong>대통령을 포함한 스페셜팀</strong>을 결성해 도마+인류 연합군(정현·수아·춘·전략가 세희·니카)이 고너 군단에 맞서 싸우고, 그 속에서 <strong>2년 내 멸망 100%</strong>와 <strong>칼의 딸 얼굴 = 세희</strong> 반전이 터지며 <strong>현태는 칼의 유언처럼 '제3의 지구'로 보낼지를 심각하게 고민하게 된다.</strong></div>
-      </div>
-      <div class="act-item">
-        <button class="act-head" type="button">
-          <span class="act-no">4막</span>
-          <span class="act-title">유령 우주선의 도착과 최종 대결</span>
-          <span class="act-chevron">›</span>
-        </button>
-        <div class="act-body">통신이 끊겨 아무도 하늘을 보지 못하는 사이, 감시망을 뚫고 진입한 거대한 우주선이 <strong>도윤의 집</strong>으로 내려온다. 도윤은 현태의 방해공작을 끝까지 뚫어내고 결국 승리한다.</div>
-      </div>
-      <div class="act-item">
-        <button class="act-head" type="button">
-          <span class="act-no">5막</span>
-          <span class="act-title">칼의 이야기 · 마지막 경우의 수 · 루프의 끝</span>
-          <span class="act-chevron">›</span>
-        </button>
-        <div class="act-body">끝까지 인류 멸망을 믿던 현태에게 <strong>1세대 칼이 직접 말을 걸며 1세대 지구 스토리</strong>를 보여 준다. 고너가 심었다고 믿었던 DNA는 사실 <strong>칼 본인</strong>이었고, <strong>현태 본인까지 속여야만 3세대 지구로 도망치는 루프를 끊을 수 있는 마지막 경우의 수</strong>였다. 도마에게 노출되는 위기 속에서 현태는 도윤에게 끝까지 말하지 않은 채, 스스로 총으로 자신의 머리를 쏘아 <strong>고너와 3세대 루프의 연결고리를 영원히 끊는다.</strong><br><br><strong>결말(에필로그):</strong> 칼이 만든 <strong>도마가 세희의 시한부 병을 고쳐 주려 하지만</strong>, 누구보다 살고 싶었던 세희조차 눈앞의 AI 참상을 목격한 끝에 <em>"AI는 위험하고, 인간에게는 정해진 운명이 있다"</em>며 스스로 치료를 거절한다. <strong>도윤은 AI 발전을 일정 수준 아래로 하향·통제</strong>해 세계 평화 발전에 기여하는 새로운 질서를 세운다.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TAB 2: 인물 -->
-  <section id="view-chars" class="view">
-    <div class="sec-title">
-      <h2>인물 관계도</h2>
-      <span>CONNECTIONS</span>
-    </div>
-
-    <div class="rel-box">
-      <svg viewBox="0 0 360 408" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="소설 인물 관계도">
-        <!-- Layer 1 Lines: 칼 ↔ 도마 -->
-        <line x1="124" y1="41" x2="236" y2="41" stroke="rgba(103,212,255,0.65)" stroke-width="1.6"/>
-        <text x="180" y="34" fill="#67D4FF" font-size="9.5" text-anchor="middle">제작 · 단절 AI</text>
-
-        <!-- 칼 → 세희 (딸과 같은 얼굴) -->
-        <line x1="92" y1="60" x2="262" y2="118" stroke="rgba(255,192,105,0.5)" stroke-width="1.4" stroke-dasharray="4 3"/>
-        <rect x="134" y="79" width="84" height="16" rx="4" fill="#0F1722"/>
-        <text x="176" y="90" fill="#FFC069" font-size="9" text-anchor="middle">딸과 같은 얼굴</text>
-
-        <!-- 도윤 ↔ 세희 -->
-        <line x1="124" y1="138" x2="236" y2="138" stroke="rgba(255,192,105,0.85)" stroke-width="1.9"/>
-        <text x="180" y="130" fill="#FFC069" font-size="9.2" font-weight="600" text-anchor="middle">반쪽 DNA · 연인</text>
-        <text x="180" y="151" fill="#D8B37B" font-size="8.2" text-anchor="middle">4부 전략가 합류</text>
-
-        <!-- 도윤 ↔ 현태 (고아원 절친 / 화해) -->
-        <line x1="72" y1="158" x2="72" y2="216" stroke="rgba(255,107,122,0.75)" stroke-width="1.6"/>
-        <text x="78" y="183" fill="#FF9AA4" font-size="8.6">고아원 절친 · 대립</text>
-        <text x="78" y="195" fill="#FFC069" font-size="8.2">→ 설득 끝 화해</text>
-
-        <!-- 태범 → 현태 (흑화 설계) -->
-        <line x1="226" y1="184" x2="122" y2="216" stroke="rgba(255,107,122,0.75)" stroke-width="1.3" stroke-dasharray="3 2"/>
-        <text x="179" y="196" fill="#FF9AA4" font-size="8" text-anchor="middle">흑화 설계</text>
-
-        <!-- 태범 Node -->
-        <rect x="226" y="166" width="114" height="34" rx="9" fill="#23161B" stroke="#FF6B7A" stroke-width="1.2" stroke-dasharray="3 2"/>
-        <text x="283" y="181" fill="#FFE0E3" font-size="10.2" font-weight="700" text-anchor="middle">태범</text>
-        <text x="283" y="193" fill="#D49AA2" font-size="7.5" text-anchor="middle">스파이 총책임자</text>
-
-        <!-- 현태 ↔ 고너 (조기 완성 · 킬스위치) -->
-        <line x1="134" y1="237" x2="226" y2="237" stroke="rgba(255,107,122,0.85)" stroke-width="1.7"/>
-        <text x="180" y="229" fill="#FF9AA4" font-size="8.8" font-weight="600" text-anchor="middle">조기 완성 · 킬스위치</text>
-        <text x="180" y="250" fill="#B99AA0" font-size="7.8" text-anchor="middle">AI 혐오 ↔ 뇌 속 DNA</text>
-
-        <!-- 도마 ↔ 고너 (로봇 전쟁, 우측 외곽선) -->
-        <path d="M 340,41 L 352,41 L 352,237 L 340,237" fill="none" stroke="rgba(255,107,122,0.55)" stroke-width="1.4" stroke-dasharray="3 3"/>
-        <text x="348" y="139" fill="#FF8E99" font-size="8.2" text-anchor="middle" transform="rotate(90 348 139)">로봇 전쟁</text>
-
-        <!-- 현태 → 니카 (유일하게 지킨 AI) -->
-        <path d="M 78,258 L 78,284 L 300,284 L 300,322" fill="none" stroke="rgba(255,192,105,0.65)" stroke-width="1.4" stroke-dasharray="4 3"/>
-        <rect x="148" y="275" width="98" height="16" rx="4" fill="#0F1722"/>
-        <text x="197" y="286" fill="#FFC069" font-size="8.6" text-anchor="middle">유일하게 지킨 유산 AI</text>
-
-        <!-- 도윤 → 동료 3인방 (좌측 외곽선) -->
-        <path d="M 20,138 L 9,138 L 9,340 L 22,340" fill="none" stroke="rgba(103,212,255,0.48)" stroke-width="1.3" stroke-dasharray="3 3"/>
-        <text x="13" y="276" fill="#67D4FF" font-size="7.6" text-anchor="middle" transform="rotate(-90 13 276)">연구소 동료</text>
-
-        <!-- Group Box: 4부 연합군 -->
-        <rect x="17" y="302" width="326" height="72" rx="11" fill="rgba(103,212,255,0.04)" stroke="rgba(103,212,255,0.28)" stroke-width="1" stroke-dasharray="3 3"/>
-        <text x="27" y="315" fill="#7FB8D6" font-size="8.3" font-weight="600">4부 연합군 · 도마 + 인류</text>
-
-        <!-- Nodes: Layer 1 -->
-        <rect x="20" y="22" width="104" height="38" rx="10" fill="#182231" stroke="#67D4FF" stroke-width="1.3"/>
-        <text x="72" y="39" fill="#E9EFF7" font-size="11.5" font-weight="700" text-anchor="middle">칼 (1세대)</text>
-        <text x="72" y="52" fill="#8FB0C9" font-size="8" text-anchor="middle">개발 총책임자</text>
-
-        <rect x="236" y="22" width="104" height="38" rx="10" fill="#182231" stroke="#67D4FF" stroke-width="1.3"/>
-        <text x="288" y="39" fill="#E9EFF7" font-size="11.5" font-weight="700" text-anchor="middle">도마 (AI)</text>
-        <text x="288" y="52" fill="#8FB0C9" font-size="8" text-anchor="middle">한국 가동 · 연합군</text>
-
-        <!-- Nodes: Layer 2 -->
-        <rect x="20" y="118" width="104" height="40" rx="10" fill="#182231" stroke="#FFC069" stroke-width="1.5"/>
-        <text x="72" y="136" fill="#E9EFF7" font-size="12" font-weight="700" text-anchor="middle">도윤</text>
-        <text x="72" y="149" fill="#C9B38A" font-size="8" text-anchor="middle">전교 2등 · 수신기</text>
-
-        <rect x="236" y="118" width="104" height="40" rx="10" fill="#182231" stroke="#FFC069" stroke-width="1.5"/>
-        <text x="288" y="136" fill="#E9EFF7" font-size="12" font-weight="700" text-anchor="middle">세희</text>
-        <text x="288" y="149" fill="#C9B38A" font-size="8" text-anchor="middle">시한부 · 반쪽 좌표</text>
-
-        <!-- Nodes: Layer 3 -->
-        <rect x="20" y="216" width="114" height="42" rx="10" fill="#23181D" stroke="#FF6B7A" stroke-width="1.4"/>
-        <text x="77" y="234" fill="#FFE0E3" font-size="11.5" font-weight="700" text-anchor="middle">현태</text>
-        <text x="77" y="248" fill="#D49AA2" font-size="7.6" text-anchor="middle">위장명 에릭 · 방첩관</text>
-
-        <rect x="226" y="216" width="114" height="42" rx="10" fill="#23161B" stroke="#FF6B7A" stroke-width="1.4"/>
-        <text x="283" y="234" fill="#FFD1D6" font-size="11.5" font-weight="700" text-anchor="middle">고너 (AI)</text>
-        <text x="283" y="248" fill="#D49AA2" font-size="7.8" text-anchor="middle">러시아 완성 · 멸망군</text>
-
-        <!-- Nodes: Layer 4 (Alliance) -->
-        <rect x="24" y="322" width="72" height="42" rx="9" fill="#142030" stroke="#67D4FF" stroke-width="1.2"/>
-        <text x="60" y="340" fill="#E9EFF7" font-size="11" font-weight="700" text-anchor="middle">정현</text>
-        <text x="60" y="354" fill="#8FB0C9" font-size="7.8" text-anchor="middle">보안 · 지휘</text>
-
-        <rect x="104" y="322" width="72" height="42" rx="9" fill="#142030" stroke="#67D4FF" stroke-width="1.2"/>
-        <text x="140" y="340" fill="#E9EFF7" font-size="11" font-weight="700" text-anchor="middle">수아</text>
-        <text x="140" y="354" fill="#8FB0C9" font-size="7.8" text-anchor="middle">계산 · 전략</text>
-
-        <rect x="184" y="322" width="72" height="42" rx="9" fill="#142030" stroke="#67D4FF" stroke-width="1.2"/>
-        <text x="220" y="340" fill="#E9EFF7" font-size="11" font-weight="700" text-anchor="middle">춘</text>
-        <text x="220" y="354" fill="#8FB0C9" font-size="7.8" text-anchor="middle">정비 · 전선</text>
-
-        <rect x="264" y="322" width="72" height="42" rx="9" fill="#211D15" stroke="#FFC069" stroke-width="1.3"/>
-        <text x="300" y="340" fill="#FFF0D1" font-size="11" font-weight="700" text-anchor="middle">니카 (AI)</text>
-        <text x="300" y="354" fill="#C9B38A" font-size="7.8" text-anchor="middle">전우 유산</text>
-
-        <!-- Compact Legend -->
-        <circle cx="52" cy="393" r="3.5" fill="#67D4FF"/>
-        <text x="61" y="396" fill="#9BB5C9" font-size="8.6">1세대 · 연합군</text>
-        <circle cx="156" cy="393" r="3.5" fill="#FFC069"/>
-        <text x="165" y="396" fill="#D8C299" font-size="8.6">반쪽 DNA · 유산</text>
-        <circle cx="268" cy="393" r="3.5" fill="#FF6B7A"/>
-        <text x="277" y="396" fill="#D9A3AA" font-size="8.6">고너 · 대립</text>
-      </svg>
-    </div>
-
-    <div class="sec-title">
-      <h2>등장인물 카드</h2>
-      <span>11 CHARACTERS</span>
-    </div>
-
-    <div class="char-grid">
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">도윤</h3>
-          <span class="badge amber">남자 주인공</span>
-        </div>
-        <p class="char-role">고아원 출신 · 전교 2등 · 정부 최고 연구원</p>
-        <p class="char-desc">현태와 고아원에서 함께 자란 절친. 잠이 덜 깬 눈 밑이 옅게 그늘지고 입가가 축 처진, 평범하고 지친 연구원 인상이다. 1부에서는 대놓고 설명하지 않고 생활 습관과 빈 집의 공기 속에 고아라는 사실이 은은하게 배어 나온다. 고너가 모든 분석과 실험을 대신해 주는 연구소에서 '확인' 버튼만 누르며 지친 하루를 견딘다. 연구소가 그 전파를 수신·재생한 순간부터 이명과 악몽, 좌표 숫자에 시달리고, 세희를 만나며 처음으로 지키고 싶은 것을 갖는다.</p>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">세희</h3>
-          <span class="badge amber">여자 주인공</span>
-        </div>
-        <p class="char-role">불치병(시한부) 환자 · 전략가 · 다른 반쪽 DNA · 연인</p>
-        <p class="char-desc"><strong>빨간 머리, 붉은 눈동자, 새하얀 피부에 순수하게 예쁜 얼굴</strong> — 도윤보다 머리 하나쯤 작은 마른 키. 부모님이 <strong>'AI 개발 반대 시위대(협회)'의 최종 회장</strong>이었으나, 딸이 불치병에 걸리자 딸을 살리려 <strong>AI 개발을 다시 주장했다가 협회 사람들에게 비참하게 맞아 죽어</strong> 홀로 남았다. 1부에서는 길가의 AI 반대 시위대를 바라보며 눈물 흘리는 소녀로 도윤에게 우연히 목격된다. 죽음을 앞두고도 <strong>"AI가 더 발달하면 내 병도 나을 수 있다"</strong>고 믿으며 애써 밝게 살아가고, <strong>4부 로봇 전쟁에서는 전략가 위치로 전선을 훌륭히 막아 낸다.</strong> 결말에서는 도마가 치료를 제안하지만, 누구보다 살고 싶었음에도 AI 참상을 직접 목격한 끝에 <em>"AI는 위험하고, 인간에게는 정해진 운명이 있다"</em>며 스스로 거절한다.</p>
-        <div class="char-twist">반전: 1세대 연구원 칼이 우주로 보낸 '딸'과 똑같은 얼굴.</div>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">칼</h3>
-          <span class="badge cyan">1세대 총책임자</span>
-        </div>
-        <p class="char-role">연구원 · 도마의 제작자</p>
-        <p class="char-desc">수만 번의 시뮬레이션 끝에 2년 내 인류 멸망 확률 100%를 확인한다. 사랑하는 아내와 딸을 우주로 보내는 한편, <strong>3세대 루프를 끊을 마지막 경우의 수로 자신의 DNA를 '고너의 위장 DNA'로 둔갑시켜 현태 안에 심어 두었다.</strong> 5부에서 현태에게 직접 말을 걸어 1세대 지구 스토리와 <em>현태까지 속여야 했던 이유</em>를 털어놓는다.</p>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">도마</h3>
-          <span class="badge cyan">외부 단절 AI</span>
-        </div>
-        <p class="char-role">칼이 만든 독자적 AI · 한국 수호</p>
-        <p class="char-desc">외부와 완전히 단절된 채 자기만의 데이터로 학습했다. 유령 주파수로 우주선을 인도하며, 러시아에서 완성된 고너에 맞서 <strong>한국을 지키기 위해 전면 로봇 전쟁</strong>을 벌이지만 물적 자원 열세로 패배할 수밖에 없는 상황에 몰린다.</p>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">고너 (Goner)</h3>
-          <span class="badge red">메인 AI</span>
-        </div>
-        <p class="char-role">러시아에서 완성된 1·2세대 통합 AI</p>
-        <p class="char-desc">전파 수신 전부터 <strong>순수한 현태의 압도적 천재성</strong> 덕분에 도마의 예상보다 훨씬 빨리 러시아에서 완성됐다(고너조차 <em>"계산치 밖의 천재"</em>라며 놀람). 하지만 마지막에 수만 번 계산 끝에도 <strong>'인간의 감정'</strong>을 계산하지 못해 현태에게 최후의 순간까지 배신당하며 소멸한다.</p>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">현태</h3>
-          <span class="badge red">인간 대립자</span>
-        </div>
-        <p class="char-role">고아원 절친 · 위장명 '에릭' · 정부 방첩관 (이중 스파이)</p>
-        <p class="char-desc">한국에서는 본명 대신 위장명 <strong>'에릭'</strong>으로 국정원 사이버사령부 방첩관이 되어 내려온다. 도윤은 로비에서 얼굴을 보자마자 단번에 현태임을 알아보고, 그날 밤 둘은 술잔을 기울인다. 현태는 <em>"빚쟁이었던 부모가 고아였던 나를 찾아와서 데려갔고, 평생 병수발만 들었다"</em>고 거짓 사연을 털어놓지만, 그 술자리에서 AI 개발 반대 시위대 다섯 명이 도윤의 사원증을 보고 시비를 걸자 <strong>능수능란하게 다섯 명을 제압</strong>한다(거짓 사연과 극명한 대비를 이루는 강력한 복선). 러시아로 납치돼 태범 밑에서 훈련받던 중 전우 <strong>승현</strong>과 몰래 만든 AI <strong>'니카'</strong>로 한국에 SOS를 보냈지만, <strong>한국 정부가 외교 문제를 두려워해 그 신호를 곧바로 러시아에 넘긴다.</strong> 태범이 승현만 사살하며 <em>"니들은 한국에서 단순 짐덩어리 쓰레기들이나 다름없다"</em>고 조롱하자, <strong>한국에 대한 배신감 + 승현의 죽음에서 온 러시아 혐오감</strong>으로 두 나라 모두를 증오하게 된다. 이후 도윤이 다녀간 우주선에 들어가 <strong>도마를 밀어낸 고너의 유혹</strong>(<em>"사실 넌 내가 만든 DNA다. 내 모든 지식을 줄 테니, 날 네가 멸망시키고 싶은 곳으로 보내 다오. 그러면 영원히 깨지 않는 꿈속에서 사랑하는 사람들과 행복하게 살게 해 주겠다"</em>)을 듣고, <strong>고너를 러시아로 보낸다.</strong> AI를 <strong>'바퀴벌레'</strong>라 경멸하면서도 승현의 유산인 니카만은 끝내 지킨다.</p>
-        <div class="char-twist red">5부 반전 · 최후의 구원: 사실 칼의 DNA를 품은 '마지막 경우의 수'. 5부에서 칼에게 직접 1세대 진실을 듣고 도윤과 화해한 뒤, 파괴 스위치가 자기 머리임을 숨긴 채 스스로 총을 쏴 고너와 3세대 루프를 영원히 끊는다.</div>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">정현</h3>
-          <span class="badge cyan">연합군 조연</span>
-        </div>
-        <p class="char-role">보안·전술 담당 · 무뚝뚝한 원칙주의자</p>
-        <p class="char-desc">도윤보다 한 뼘 큰 단정한 키, 짧게 다듬은 흑발, 첫 단추부터 끝까지 채운 각 잡힌 회색 재킷, 흔들림 없는 눈빛 — <strong>똑똑하고 똑부러지는 스타일</strong>. 1부에서 "담배 연기 또 들어온다"며 도윤을 갈구던 깐깐한 동료. 4부 로봇 전쟁이 터지면 "명령 체계 무너졌으니 내 방식대로 간다"며 인류+도마 연합군을 지휘한다.</p>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">수아</h3>
-          <span class="badge cyan">연합군 조연</span>
-        </div>
-        <p class="char-role">전략가 · 냉철한 숫자광</p>
-        <p class="char-desc">도윤보다 한 뼘쯤 작은 날씬한 키, 턱선 길이로 깔끔하게 다듬은 흑발 단발, 얇은 금속테 안경, 흰 셔츠·어두운 조끼의 단정한 오피스룩, 또렷한 눈매 — <strong>예쁜 안경 쓴 직장인 스타일</strong>. 감정 없이 확률만 보는 천재 동료. 1부에서 AI에 의존하는 도윤을 한심해하다가, 4부에서는 유일하게 도마의 전술 한계를 계산으로 메워 주는 오른팔로 활약한다.</p>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">춘</h3>
-          <span class="badge cyan">연합군 조연</span>
-        </div>
-        <p class="char-role">현장파 정비 에이스 · 장비 결벽증</p>
-        <p class="char-desc">도윤보다 반 뼘 작은 마른 체구, 목덜미까지 내려오는 헝클어진 검은 머리, 구겨진 회색 작업복 주머니에 삐져나온 드라이버·육각 렌치, 호기심으로 번쩍이는 큰 눈, 혼잣말 버릇 — <strong>미치광이 엉뚱한 스타일</strong>. 장비 상태에 병적으로 집착하는 실무형 동료. 1부에서 로봇 결함 잡느라 투덜대다가, 4부 최전선에서 부서진 도마 로봇들을 직접 고쳐 가며 끝까지 버틴다.</p>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">니카</h3>
-          <span class="badge amber">유산 AI</span>
-        </div>
-        <p class="char-role">러시아 전우 승현과 함께 만든 AI · 연합군 참전</p>
-        <p class="char-desc">2부에서 태범에게 사살된 현태의 마지막 전우 <strong>승현</strong>과 함께 몰래 만든 작은 AI. 이름은 현태가 <strong>유일하게 가봤던 해외여행지인 삿포로(니카 위스키 간판)</strong>에서 따왔다. 둘이 <strong>한국에 SOS를 보냈다가 한국이 러시아에 그대로 넘겨 승현이 죽게 된 비극의 매개체</strong>이기도 하다. AI를 '바퀴벌레'라 증오하는 현태가 유일하게 부수지 못하고 품어 온 승현의 유산으로, 4부 로봇 전쟁에서 함께 고너와 맞선다.</p>
-      </article>
-
-      <article class="char-card">
-        <div class="char-top">
-          <h3 class="char-name">태범</h3>
-          <span class="badge red">2부 핵심 빌런</span>
-        </div>
-        <p class="char-role">러시아 스파이 총책임자 · 현태 흑화의 설계자</p>
-        <p class="char-desc">고교 시절 현태를 러시아로 납치해 가두고, "못하면 죽인다, 배신하면 죽인다"는 냉혹한 규율 아래 생존·스파이 훈련을 총괄한 인물. 현태·승현이 니카로 보낸 SOS를 한국 정부가 그대로 넘겨 주자 배신의 대가로 승현만 사살하며 <em>"한국은 니들한테 관심도 없다. 니들은 한국에서 단순 짐덩어리 쓰레기들이나 다름없다"</em>고 쐐기를 박아 현태를 <strong>완벽히 흑화시킨 장본인</strong>이다.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- TAB 3: 원고 -->
-  <section id="view-manuscript" class="view">
+  <section id="view-manuscript" class="view active">
     <div class="part-filter" role="tablist" aria-label="부 필터">
       <button class="part-btn active" type="button" data-part="all">전체 60화</button>
       <button class="part-btn" type="button" data-part="1">1부</button>
@@ -1079,7 +778,7 @@ textarea#memoInput:focus { border-color: var(--cyan); }
     <div class="part-head">
       <div class="part-label" id="partLabel">1부 · 균열과 전조 <span>도윤 1인칭 · 1~12화</span></div>
       <select class="ch-select" id="chSelect" aria-label="회차 선택">
-          <optgroup label="1부 · 균열과 전조 (1~12화)">
+          <optgroup label="1부 (1~12화)">
             <option value="1" selected>1화 · 처음은 어디일까</option>
             <option value="2">2화 · 연기 속의 이름</option>
             <option value="3">3화 · 환자복과 밤하늘</option>
@@ -1093,7 +792,7 @@ textarea#memoInput:focus { border-color: var(--cyan); }
             <option value="11">11화 · 파견 통보</option>
             <option value="12">12화 · 스파이 잡는 사람</option>
           </optgroup>
-          <optgroup label="2부 · 붉은 방의 기억 (13~24화)">
+          <optgroup label="2부 (13~24화)">
             <option value="13">13화 · 붉은 방</option>
             <option value="14">14화 · 새끼 사자들</option>
             <option value="15">15화 · 첫 시험</option>
@@ -1107,7 +806,7 @@ textarea#memoInput:focus { border-color: var(--cyan); }
             <option value="23">23화 · 귀환</option>
             <option value="24">24화 · 스파이 잡는 사람</option>
           </optgroup>
-          <optgroup label="3부 · 병원 옥상과 반쪽의 좌표 (25~36화)">
+          <optgroup label="3부 (25~36화)">
             <option value="25">25화 · 옥상의 숫자</option>
             <option value="26">26화 · 반쪽의 좌표</option>
             <option value="27">27화 · 도윤의 방</option>
@@ -1121,7 +820,7 @@ textarea#memoInput:focus { border-color: var(--cyan); }
             <option value="35">35화 · 붉은 방의 아이</option>
             <option value="36">36화 · 조용한 밤</option>
           </optgroup>
-          <optgroup label="4부 · 칼과 도마, 그리고 AI 전쟁 (37~48화)">
+          <optgroup label="4부 (37~48화)">
             <option value="37">37화 · 끊긴 콜라인</option>
             <option value="38">38화 · 도마</option>
             <option value="39">39화 · 스페셜팀</option>
@@ -1135,7 +834,7 @@ textarea#memoInput:focus { border-color: var(--cyan); }
             <option value="47">47화 · 고너의 유전자</option>
             <option value="48">48화 · 제3의 지구</option>
           </optgroup>
-          <optgroup label="5부 · 유령 우주선과 루프의 끝 (49~60화)">
+          <optgroup label="5부 (49~60화)">
             <option value="49">49화 · 유령 우주선</option>
             <option value="50">50화 · 도윤의 집</option>
             <option value="51">51화 · 루프</option>
@@ -4393,105 +4092,21 @@ textarea#memoInput:focus { border-color: var(--cyan); }
       <div style="margin-top:26px;text-align:right;"><button class="chip-btn next-ch-btn" type="button" data-next="1">처음으로 · 1화 · 처음은 어디일까 →</button></div>
     </article>
   </section>
-
-  <!-- TAB 4: 메모 -->
-  <section id="view-memo" class="view">
-    <div class="sec-title">
-      <h2>아이디어 메모장</h2>
-      <span>AUTO-SAVED</span>
-    </div>
-
-    <div class="memo-form">
-      <div class="tag-row" id="tagRow">
-        <button class="tag-btn active" type="button" data-tag="장면">장면</button>
-        <button class="tag-btn" type="button" data-tag="반전">반전</button>
-        <button class="tag-btn" type="button" data-tag="대사">대사</button>
-        <button class="tag-btn" type="button" data-tag="설정">설정</button>
-      </div>
-      <textarea id="memoInput" placeholder="갑자기 떠오른 장면이나 대사, 현태의 과거, 세희와의 에피소드를 바로 적어 두세요."></textarea>
-      <div class="memo-actions">
-        <button class="primary-btn" type="button" id="addMemoBtn">메모 저장</button>
-      </div>
-    </div>
-
-    <div class="memo-list" id="memoList"></div>
-
-    <a class="cta-link" href="prompt:소설 작업실 아이디어 메모장에 새로 적은 내용 확인하고 설정집에 반영해 줘!">메모 내용 칼도마에게 전달하기</a>
-  </section>
 </div>
-
-<nav class="bottom-nav" aria-label="소설 작업실 메뉴">
-  <div class="nav-inner">
-    <button class="nav-btn active" type="button" data-view="bible">
-      <svg class="glyph" aria-hidden="true"><use href="#glyph-list"></use></svg>
-      <span>설정·5막</span>
-    </button>
-    <button class="nav-btn" type="button" data-view="chars">
-      <svg class="glyph" aria-hidden="true"><use href="#glyph-user"></use></svg>
-      <span>인물</span>
-    </button>
-    <button class="nav-btn" type="button" data-view="manuscript">
-      <svg class="glyph" aria-hidden="true"><use href="#glyph-book"></use></svg>
-      <span>원고</span>
-    </button>
-    <button class="nav-btn" type="button" data-view="memo">
-      <svg class="glyph" aria-hidden="true"><use href="#glyph-pencil"></use></svg>
-      <span>메모</span>
-    </button>
-  </div>
-</nav>
 
 <script>
 (function () {
-  // Bottom nav tabs
-  var navBtns = document.querySelectorAll(".nav-btn");
-  var views = {
-    bible: document.getElementById("view-bible"),
-    chars: document.getElementById("view-chars"),
-    manuscript: document.getElementById("view-manuscript"),
-    memo: document.getElementById("view-memo")
-  };
-
-  function showView(name, opts) {
-    if (!views[name]) return;
-    Object.keys(views).forEach(function (k) {
-      views[k].classList.toggle("active", k === name);
-    });
-    navBtns.forEach(function (b) {
-      b.classList.toggle("active", b.dataset.view === name);
-    });
-    try { sessionStorage.setItem("activeView", name); } catch (e) {}
-    if (!opts || !opts.noSave) {
-      try { localStorage.setItem("reader:lastView", name); } catch (e) {}
-    }
-    if (!opts || !opts.noScroll) {
-      window.scrollTo({ top: 0, behavior: "instant" });
-    }
-  }
-
-  navBtns.forEach(function (b) {
-    b.addEventListener("click", function () { showView(b.dataset.view); });
-  });
-
-  // Act accordion
-  document.querySelectorAll(".act-head").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      btn.parentElement.classList.toggle("open");
-    });
-  });
-
-  // Chapter switcher (part filter + select + chips + next)
   var chBtns = document.querySelectorAll(".chip-btn[data-ch]");
   var chArticles = document.querySelectorAll("article.manuscript[id^='ch-']");
   var partBtns = document.querySelectorAll(".part-btn");
   var chSelect = document.getElementById("chSelect");
   var partLabel = document.getElementById("partLabel");
   var PART_NAMES = {
-    "1": ["1부 · 균열과 전조", "도윤 1인칭 · 1~12화"],
-    "2": ["2부 · 붉은 방의 기억", "현태 1인칭 · 13~24화"],
-    "3": ["3부 · 병원 옥상과 반쪽의 좌표", "도윤 1인칭 · 25~36화"],
-    "4": ["4부 · 칼과 도마, 그리고 AI 전쟁", "도윤 1인칭 · 37~48화"],
-    "5": ["5부 · 유령 우주선과 루프의 끝", "전체 시점 · 49~60화"]
+    "1": ["1부", "1~12화"],
+    "2": ["2부", "13~24화"],
+    "3": ["3부", "25~36화"],
+    "4": ["4부", "37~48화"],
+    "5": ["5부", "49~60화"]
   };
   var PART_FIRST = { "1": 1, "2": 13, "3": 25, "4": 37, "5": 49 };
   var activePart = "all";
@@ -4505,6 +4120,15 @@ textarea#memoInput:focus { border-color: var(--cyan); }
     return "5";
   }
 
+  function setLabel(main, sub) {
+    if (!partLabel) return;
+    partLabel.innerHTML = "";
+    partLabel.appendChild(document.createTextNode(main + " "));
+    var sp = document.createElement("span");
+    sp.textContent = sub;
+    partLabel.appendChild(sp);
+  }
+
   function applyPart(part, openFirst, opts) {
     activePart = part;
     partBtns.forEach(function (b) {
@@ -4515,13 +4139,9 @@ textarea#memoInput:focus { border-color: var(--cyan); }
       b.style.display = show ? "" : "none";
     });
     if (part !== "all" && PART_NAMES[part]) {
-      partLabel.innerHTML = "";
-      partLabel.appendChild(document.createTextNode(PART_NAMES[part][0] + " "));
-      var sp = document.createElement("span");
-      sp.textContent = PART_NAMES[part][1];
-      partLabel.appendChild(sp);
+      setLabel(PART_NAMES[part][0], PART_NAMES[part][1]);
     } else {
-      partLabel.innerHTML = '전체 60화 <span>1부~5부 · 완결</span>';
+      setLabel("전체 60화", "1부~5부 · 완결");
     }
     if (!opts || !opts.noSave) {
       try { localStorage.setItem("reader:lastPart", part); } catch (e) {}
@@ -4535,13 +4155,8 @@ textarea#memoInput:focus { border-color: var(--cyan); }
     var p = partOf(n);
     if (activePart !== "all" && activePart !== p) {
       applyPart(p, false, opts);
-    } else if (activePart === "all") {
-      partLabel.innerHTML = "";
-      var pn = PART_NAMES[p];
-      partLabel.appendChild(document.createTextNode(pn[0] + " "));
-      var sp = document.createElement("span");
-      sp.textContent = pn[1];
-      partLabel.appendChild(sp);
+    } else if (activePart === "all" && PART_NAMES[p]) {
+      setLabel(PART_NAMES[p][0], PART_NAMES[p][1]);
     }
     chBtns.forEach(function (b) {
       var match = b.dataset.ch === String(n);
@@ -4588,30 +4203,22 @@ textarea#memoInput:focus { border-color: var(--cyan); }
     btn.addEventListener("click", function () { openChapter(btn.dataset.next); });
   });
 
-  // Restore last-read view, part, chapter, and scroll position
+  // Restore last-read part, chapter, scroll
   var restoredPart = "all";
-  var restoredCh = null;
-  var restoredView = null;
+  var restoredCh = 1;
   var restoredScroll = 0;
   try {
     var lp = localStorage.getItem("reader:lastPart");
     if (lp === "all" || PART_NAMES[lp]) restoredPart = lp;
     var lc = parseInt(localStorage.getItem("reader:lastCh"), 10);
     if (!isNaN(lc) && lc >= 1 && lc <= 60) restoredCh = lc;
-    var lv = localStorage.getItem("reader:lastView") || sessionStorage.getItem("activeView");
-    if (lv && views[lv]) restoredView = lv;
     var ls = parseInt(localStorage.getItem("reader:lastScroll"), 10);
     if (!isNaN(ls) && ls > 0) restoredScroll = ls;
   } catch (e) {}
 
   applyPart(restoredPart, false, { noSave: true });
-  if (restoredCh !== null) {
-    openChapter(restoredCh, { noScroll: true, noSave: true });
-  }
-  if (restoredView) {
-    showView(restoredView, { noScroll: restoredView === "manuscript" && restoredScroll > 0, noSave: true });
-  }
-  if ((restoredView === "manuscript" || (!restoredView && views.manuscript.classList.contains("active"))) && restoredScroll > 0) {
+  openChapter(restoredCh, { noScroll: true, noSave: true });
+  if (restoredScroll > 0) {
     requestAnimationFrame(function () {
       setTimeout(function () {
         window.scrollTo({ top: restoredScroll, behavior: "instant" });
@@ -4619,10 +4226,8 @@ textarea#memoInput:focus { border-color: var(--cyan); }
     });
   }
 
-  // Save scroll position while reading manuscript (debounced)
   var scrollTimer = null;
   window.addEventListener("scroll", function () {
-    if (!views.manuscript.classList.contains("active")) return;
     if (scrollTimer) clearTimeout(scrollTimer);
     scrollTimer = setTimeout(function () {
       try {
@@ -4631,127 +4236,28 @@ textarea#memoInput:focus { border-color: var(--cyan); }
     }, 250);
   }, { passive: true });
 
-  // Reader font size (device preference -> sessionStorage)
+  // Font size (saved locally per reader device)
   var size = 15.5;
   try {
-    var s = parseFloat(sessionStorage.getItem("readerSize"));
+    var s = parseFloat(localStorage.getItem("reader:fontSize"));
     if (!isNaN(s) && s >= 13 && s <= 21) size = s;
   } catch (e) {}
   document.documentElement.style.setProperty("--reader-size", size + "px");
 
-  document.getElementById("fontDown").addEventListener("click", function () {
+  var downBtn = document.getElementById("fontDown");
+  var upBtn = document.getElementById("fontUp");
+  if (downBtn) downBtn.addEventListener("click", function () {
     size = Math.max(13, size - 1);
     document.documentElement.style.setProperty("--reader-size", size + "px");
-    try { sessionStorage.setItem("readerSize", String(size)); } catch (e) {}
+    try { localStorage.setItem("reader:fontSize", String(size)); } catch (e) {}
   });
-  document.getElementById("fontUp").addEventListener("click", function () {
+  if (upBtn) upBtn.addEventListener("click", function () {
     size = Math.min(21, size + 1);
     document.documentElement.style.setProperty("--reader-size", size + "px");
-    try { sessionStorage.setItem("readerSize", String(size)); } catch (e) {}
+    try { localStorage.setItem("reader:fontSize", String(size)); } catch (e) {}
   });
-
-  // Memos (one localStorage key per memo: "memo:<id>")
-  var currentTag = "장면";
-  var tagBtns = document.querySelectorAll(".tag-btn");
-  tagBtns.forEach(function (b) {
-    b.addEventListener("click", function () {
-      currentTag = b.dataset.tag;
-      tagBtns.forEach(function (x) { x.classList.toggle("active", x === b); });
-    });
-  });
-
-  var memoInput = document.getElementById("memoInput");
-  var memoList = document.getElementById("memoList");
-
-  function fmtTime(ts) {
-    var d = new Date(ts);
-    if (isNaN(d.getTime())) return "";
-    var m = d.getMonth() + 1;
-    var day = d.getDate();
-    var hh = String(d.getHours()).padStart(2, "0");
-    var mm = String(d.getMinutes()).padStart(2, "0");
-    return m + "/" + day + " " + hh + ":" + mm;
-  }
-
-  function renderMemos() {
-    var items = [];
-    for (var i = 0; i < localStorage.length; i++) {
-      var k = localStorage.key(i);
-      if (k && k.indexOf("memo:") === 0) {
-        try {
-          var obj = JSON.parse(localStorage.getItem(k));
-          if (obj && obj.text) items.push({ key: k, obj: obj });
-        } catch (e) {}
-      }
-    }
-    items.sort(function (a, b) { return (b.obj.ts || 0) - (a.obj.ts || 0); });
-    memoList.innerHTML = "";
-    if (!items.length) {
-      var empty = document.createElement("div");
-      empty.className = "empty-note";
-      empty.textContent = "아직 적은 메모가 없어요. 위 칸에 떠오르는 아이디어를 편하게 남겨 보세요!";
-      memoList.appendChild(empty);
-      return;
-    }
-    items.forEach(function (item) {
-      var card = document.createElement("div");
-      card.className = "memo-card";
-
-      var meta = document.createElement("div");
-      meta.className = "memo-meta";
-
-      var left = document.createElement("div");
-      left.style.display = "flex";
-      left.style.alignItems = "center";
-      left.style.gap = "8px";
-
-      var tag = document.createElement("span");
-      tag.className = "memo-tag";
-      tag.textContent = item.obj.tag || "메모";
-
-      var time = document.createElement("span");
-      time.className = "memo-time";
-      time.textContent = fmtTime(item.obj.ts);
-
-      left.appendChild(tag);
-      left.appendChild(time);
-
-      var del = document.createElement("button");
-      del.className = "memo-del";
-      del.type = "button";
-      del.textContent = "삭제";
-      del.addEventListener("click", function () {
-        localStorage.removeItem(item.key);
-        renderMemos();
-      });
-
-      meta.appendChild(left);
-      meta.appendChild(del);
-
-      var body = document.createElement("p");
-      body.className = "memo-text";
-      body.textContent = item.obj.text;
-
-      card.appendChild(meta);
-      card.appendChild(body);
-      memoList.appendChild(card);
-    });
-  }
-
-  document.getElementById("addMemoBtn").addEventListener("click", function () {
-    var text = memoInput.value.trim();
-    if (!text) { memoInput.focus(); return; }
-    var id = Date.now() + "-" + Math.random().toString(36).slice(2, 6);
-    var rec = { tag: currentTag, text: text, ts: Date.now() };
-    localStorage.setItem("memo:" + id, JSON.stringify(rec));
-    memoInput.value = "";
-    renderMemos();
-  });
-
-  renderMemos();
 })();
-</script>
-<script>
+
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", function () {
     navigator.serviceWorker.register("./sw.js").catch(function () {});
