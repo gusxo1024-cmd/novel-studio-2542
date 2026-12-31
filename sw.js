@@ -1,4 +1,4 @@
-const CACHE = "novel-reader-v8";
+const CACHE = "novel-reader-v9";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-180.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
